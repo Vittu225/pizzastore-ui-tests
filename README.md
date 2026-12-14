@@ -34,7 +34,7 @@
 
 1. **Клонируйте репозиторий и создайте виртуальное окружение:**
 
-       git clone https://github.com
+       git clone https://github.com/Vittu225/pizzastore-ui-tests
        cd pizzastore-ui-tests
        python -m venv venv
        .\venv\Scripts\activate
